@@ -8,6 +8,7 @@ import type { CtaTrack } from "@/lib/analytics"
 import { Reveal } from "@/components/landing/reveal"
 import { PricingPlans } from "@/components/landing/pricing-plans"
 import { TrackedLink } from "@/components/landing/tracked-link"
+import { DemoGallery } from "@/components/landing/demo-gallery"
 
 // Landing page implemented from Figma "ClearGuidenceStudio" → "LP ver 04"
 // (desktop node 270:9182, mobile node 272:2). Static artwork lives in /public/landing.
@@ -609,6 +610,16 @@ export default function LandingPage() {
               </Reveal>
             ))}
           </div>
+        </section>
+
+        {/* Product demos */}
+        <section id="demos" className={cn(SECTION, "flex flex-col gap-10 border-t border-white/[0.07] pt-16")}>
+          <SectionHeader eyebrow="See it in action" eyebrowClass="text-[11px] text-[#00d2ff]" title="Watch A One-Minute Demo">
+            <p className={LEAD}>Real screens from the app, narrated by Annett, your guide. Pick one to start.</p>
+          </SectionHeader>
+          <Reveal>
+            <DemoGallery />
+          </Reveal>
         </section>
 
         {/* Learning resources */}
