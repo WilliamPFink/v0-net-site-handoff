@@ -57,8 +57,8 @@ const PRODUCTS: Product[] = [
     priceless: "The confidence to understand what you own and why you own it.",
     totalValue: { monthly: "$145/month value", yearly: "$145/month" },
     ctaLead: "Get At",
-    monthlyPrice: "$19.99/month",
-    yearly: { was: "$239.88/year", now: "$191.90/year", discount: "20%" },
+    monthlyPrice: "$9.99/month",
+    yearly: { was: "$119.88/year", now: "$99.99/year", discount: "17%" },
     testimonial: { quote: "Give clients more than recommendations. Give them understanding.", author: "Keith W. Utah, US" },
   },
   {
@@ -80,8 +80,8 @@ const PRODUCTS: Product[] = [
     priceless: "The ability to build an investment process backed by your own analysis.",
     totalValue: { monthly: "$381/month value", yearly: "$381/month / $4,572/year" },
     ctaLead: "Start At",
-    monthlyPrice: "$79.99/month",
-    yearly: { was: "$959.88/year", now: "$479.90/year", discount: "50%" },
+    monthlyPrice: "$39.99/month",
+    yearly: { was: "$479.88/year", now: "$399.99/year", discount: "17%" },
     testimonial: { quote: "See the reasoning behind the numbers instead of relying on opinions.", author: "Kathleen M. Miami, US" },
   },
   {
@@ -103,8 +103,8 @@ const PRODUCTS: Product[] = [
     priceless: "The trust you build when clients understand the reasoning behind their investments.",
     totalValue: { monthly: "$827/month value", yearly: "$827/month / $9,924/year" },
     ctaLead: "Start At",
-    monthlyPrice: "$159.99/month",
-    yearly: { was: "$1,919.88/year", now: "$959.90/year", discount: "50%" },
+    monthlyPrice: "$79.99/month",
+    yearly: { was: "$959.88/year", now: "$799.99/year", discount: "17%" },
     testimonial: { quote: "Finally understand what I’m actually investing in.", author: "Jon L. Delaware, US" },
   },
 ]
@@ -274,7 +274,7 @@ export function PricingPlans() {
 
   return (
     <div className="flex w-full flex-col items-center gap-8">
-      <PeriodToggle period={period} onChange={setPeriod} saveLabel="Save up to 50%" className="hidden lg:inline-flex" />
+      <PeriodToggle period={period} onChange={setPeriod} saveLabel="Save 17%" className="hidden lg:inline-flex" />
 
       {/* Mobile / tablet: one "screen" — pick billing period, then the product */}
       <Panel className="w-full max-w-[430px] lg:hidden">
